@@ -1,6 +1,6 @@
 1. Add more level interaction logic
 
-	1.1 Live count bar
+	1.1 Live count bar      
 
 	1.2 reset button for the level
 
