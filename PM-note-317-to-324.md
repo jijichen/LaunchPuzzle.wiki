@@ -14,7 +14,7 @@
 
 	2.3 Make more reasonable detection on plate status. (Reset plate in low speed or out of bound) 
 
-**Not perfect**
+>**Not perfect**
 Some overlap detection is not correct since bounding box != physical outline.
 
 3. Make level selection **Not Done**
