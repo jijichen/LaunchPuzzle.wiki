@@ -13,6 +13,8 @@
 	2.2 If failed at current level, pop up window to reset to start over again. **Done**
 
 	2.3 Make more reasonable detection on plate status. (Reset plate in low speed or out of bound) 
+
 **Not perfect**
+Some overlap detection is not correct since bounding box != physical outline.
 
 3. Make level selection **Not Done**
